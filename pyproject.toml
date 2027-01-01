@@ -1,6 +1,6 @@
 [project]
 name = "dope-plot"
-version = "0.3.0"
+version = "0.3.1"
 description = "Radar, quadrant and comparison charts for TICK four-bird personality profiles — CLI and MCP server"
 authors = [{ name = "Anton Arapov" }]
 license = "Apache-2.0"
